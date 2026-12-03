@@ -1,0 +1,228 @@
+{
+  "sources": [
+    {
+      "file": "baihehui.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/baihehui.js"
+    },
+    {
+      "file": "baozi.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/baozi.js"
+    },
+    {
+      "file": "bilimanga.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/bilimanga.js"
+    },
+    {
+      "file": "ccc.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/ccc.js"
+    },
+    {
+      "file": "comic_walker.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/comic_walker.js"
+    },
+    {
+      "file": "copy_manga.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/copy_manga.js"
+    },
+    {
+      "file": "dm5.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/dm5.js"
+    },
+    {
+      "file": "dongmanmanhua.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/dongmanmanhua.js"
+    },
+    {
+      "file": "dongman_la_fixed_v101.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/dongman_la_fixed_v101.js"
+    },
+    {
+      "file": "ffppt.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/ffppt.js"
+    },
+    {
+      "file": "gfmh.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/gfmh.js"
+    },
+    {
+      "file": "goda.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/goda.js"
+    },
+    {
+      "file": "guazi_manhua_v1.1.0.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/guazi_manhua_v1.1.0.js"
+    },
+    {
+      "file": "hipmh.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/hipmh.js"
+    },
+    {
+      "file": "ikmmh_v2.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/ikmmh_v2.js"
+    },
+    {
+      "file": "laimanhua_split_hosts_v1.2.1_configurable.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/laimanhua_split_hosts_v1.2.1_configurable.js"
+    },
+    {
+      "file": "manga51.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/manga51.js"
+    },
+    {
+      "file": "manhuagui.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/manhuagui.js"
+    },
+    {
+      "file": "manhuaren.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/manhuaren.js"
+    },
+    {
+      "file": "manhuauo_fixed_v2.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/manhuauo_fixed_v2.js"
+    },
+    {
+      "file": "manwaba_fixed_v113.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/manwaba_fixed_v113.js"
+    },
+    {
+      "file": "manwang_fixed_v120.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/manwang_fixed_v120.js"
+    },
+    {
+      "file": "mh4399.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/mh4399.js"
+    },
+    {
+      "file": "mojoin_fixed_v107.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/mojoin_fixed_v107.js"
+    },
+    {
+      "file": "mycomic.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/mycomic.js"
+    },
+    {
+      "file": "noymanga.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/noymanga.js"
+    },
+    {
+      "file": "rumanhua_fixed_v16.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/rumanhua_fixed_v16.js"
+    },
+    {
+      "file": "sfacg_manhua.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/sfacg_manhua.js"
+    },
+    {
+      "file": "shonen_jump_plus.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/shonen_jump_plus.js"
+    },
+    {
+      "file": "tencent_comic_official.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/tencent_comic_official.js"
+    },
+    {
+      "file": "tuku_cc.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/tuku_cc.js"
+    },
+    {
+      "file": "wmanhua.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/wmanhua.js"
+    },
+    {
+      "file": "webtoons_zh_hant.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/webtoons_zh_hant.js"
+    },
+    {
+      "file": "youku.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/youku.js"
+    },
+    {
+      "file": "zaimanhua.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/zaimanhua.js"
+    },
+    {
+      "file": "zerobyw33.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/zerobyw33.js"
+    },
+    {
+      "file": "mangabz.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/mangabz.js"
+    },
+    {
+      "file": "cxc.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/cxc.js"
+    },
+    {
+      "file": "sunday_webry.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/sunday_webry.js"
+    },
+    {
+      "file": "lizimh.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/lizimh.js"
+    },
+    {
+      "file": "bh3.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/bh3.js"
+    },
+    {
+      "file": "manhuashe.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/manhuashe.js"
+    },
+    {
+      "file": "zazhimi.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/zazhimi.js"
+    },
+    {
+      "file": "terrahistoricus.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/terrahistoricus.js"
+    },
+    {
+      "file": "manhuawu.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/manhuawu.js"
+    },
+    {
+      "file": "sixmh.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/sixmh.js"
+    },
+    {
+      "file": "mh1234.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/mh1234.js"
+    },
+    {
+      "file": "mh160.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/mh160.js"
+    },
+    {
+      "file": "kuaikanmanhua.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/kuaikanmanhua.js"
+    },
+    {
+      "file": "relamanhua.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/relamanhua.js"
+    },
+    {
+      "file": "comicabc.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/comicabc.js"
+    },
+    {
+      "file": "favcomic.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/favcomic.js"
+    },
+    {
+      "file": "jisumanhua.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/jisumanhua.js"
+    },
+    {
+      "file": "mikagogo.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/mikagogo.js"
+    },
+    {
+      "file": "manben.js",
+      "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/manben.js"
+    },
+    {
+      "file": "recode-jm.js",
+      "upstream": "https://raw.githubusercontent.com/BB-CHICKEN/venera-jm/main/recode-jm.js"
+    }
+  ]
+}
