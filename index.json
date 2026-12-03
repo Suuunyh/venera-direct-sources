@@ -343,5 +343,11 @@
     "key": "manben",
     "version": "1.0.1",
     "description": "由 Keiyoushi 的 Mihon 扩展转换为 Venera 漫画源"
+  },
+  {
+    "name": "禁漫天堂",
+    "fileName": "recode-jm.js",
+    "key": "jm",
+    "version": "1.9.4"
   }
 ]
