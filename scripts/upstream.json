@@ -57,6 +57,10 @@
       "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/hipmh.js"
     },
     {
+      "file": "hot_manga.js",
+      "upstream": "https://raw.githubusercontent.com/venera-app/venera-configs/main/hot_manga.js"
+    },
+    {
       "file": "ikmmh_v2.js",
       "upstream": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/ikmmh_v2.js"
     },
